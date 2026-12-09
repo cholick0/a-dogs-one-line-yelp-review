@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// A dog's one-line Yelp review. The dog rates by floor temperature,
-// smell, and snack compensation — in that order.
+// A dog's one-line Yelp review of the baby gate. The dog rates by
+// smell, nose fit, and tail clearance — and the two stars were
+// earned by the cat, not the gate.
 const review =
-  "★★☆☆☆ The vet's office: floor too cold, smelled of other dogs' worst days, staff said 'good boy' then stole my dignity with a thermometer — two stars, both for the cheese they paid me to forget.";
+  "★★☆☆☆ Baby gate: smells of snacks on the other side, my nose fits but I don't, zero tail clearance — two stars, both earned by the cat, who slips through like the hallway is hers.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", review, "utf8");
